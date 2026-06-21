@@ -1,0 +1,15 @@
+{
+  "name": "@wooj/tokens",
+  "version": "0.2.0",
+  "description": "Wooj design tokens — single source of truth, generated to Swift + CSS.",
+  "type": "module",
+  "scripts": {
+    "tokens": "node build.mjs",
+    "build": "node build.mjs"
+  },
+  "files": ["dist", "tokens.json"],
+  "exports": {
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens.json": "./tokens.json"
+  }
+}

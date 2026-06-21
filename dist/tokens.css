@@ -1,0 +1,90 @@
+/* tokens.css — AUTO-GENERATED from tokens.json. Regenerate: make tokens */
+:root {
+  /* color */
+  --wooj-ground: #F3EFE4;
+  --wooj-surface: #FBFAF5;
+  --wooj-paper: #FFFEFB;
+  --wooj-ink: #1C1B1A;
+  --wooj-reading: #3F3D38;
+  --wooj-secondary: #57554E;
+  --wooj-tertiary: #8B887F;
+  --wooj-muted: #9A958A;
+  --wooj-faint: #B7B3A9;
+  --wooj-line: rgba(28, 27, 26, 0.1255);
+  --wooj-clay: #C2674F;
+  --wooj-clay-pressed: #A8543E;
+  --wooj-on-clay: #FFF8F1;
+  --wooj-amber: #D98F43;
+  /* sticky range */
+  --wooj-sticky-butter: #EAD79A;
+  --wooj-sticky-apricot: #EBC8A2;
+  --wooj-sticky-rose: #E7B6A6;
+  --wooj-sticky-blush: #E8BFC8;
+  --wooj-sticky-lilac: #D2C6DE;
+  --wooj-sticky-sage: #C6D2AE;
+  --wooj-sticky-sky: #B7CDD6;
+  --wooj-sticky-cream: #F1E9D5;
+  /* spacing */
+  --wooj-space-xxs: 4px;
+  --wooj-space-xs: 8px;
+  --wooj-space-sm: 12px;
+  --wooj-space-md: 16px;
+  --wooj-space-lg: 24px;
+  --wooj-space-xl: 32px;
+  --wooj-space-xxl: 48px;
+  --wooj-space-xxxl: 64px;
+  --wooj-space-huge: 96px;
+  /* radius */
+  --wooj-radius-sm: 8px;
+  --wooj-radius-md: 12px;
+  --wooj-radius-lg: 16px;
+  --wooj-radius-pill: 9999px;
+  /* type */
+  --wooj-type-display-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --wooj-type-display-size: 40px;
+  --wooj-type-display-line: 44px;
+  --wooj-type-display-weight: 500;
+  --wooj-type-display-tracking: -0.0125em;
+  --wooj-type-title-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --wooj-type-title-size: 28px;
+  --wooj-type-title-line: 34px;
+  --wooj-type-title-weight: 500;
+  --wooj-type-title-tracking: -0.0089em;
+  --wooj-type-heading-family: 'Apercu', -apple-system, system-ui, sans-serif;
+  --wooj-type-heading-size: 20px;
+  --wooj-type-heading-line: 26px;
+  --wooj-type-heading-weight: 600;
+  --wooj-type-heading-tracking: 0em;
+  --wooj-type-reading-family: 'Charter', Georgia, serif;
+  --wooj-type-reading-size: 21px;
+  --wooj-type-reading-line: 34px;
+  --wooj-type-reading-weight: 400;
+  --wooj-type-reading-tracking: 0em;
+  --wooj-type-body-family: 'Apercu', -apple-system, system-ui, sans-serif;
+  --wooj-type-body-size: 16px;
+  --wooj-type-body-line: 22px;
+  --wooj-type-body-weight: 400;
+  --wooj-type-body-tracking: 0em;
+  --wooj-type-label-family: 'Apercu', -apple-system, system-ui, sans-serif;
+  --wooj-type-label-size: 13px;
+  --wooj-type-label-line: 18px;
+  --wooj-type-label-weight: 500;
+  --wooj-type-label-tracking: 0.0231em;
+  --wooj-type-caption-family: 'Apercu', -apple-system, system-ui, sans-serif;
+  --wooj-type-caption-size: 11px;
+  --wooj-type-caption-line: 14px;
+  --wooj-type-caption-weight: 400;
+  --wooj-type-caption-tracking: 0.0364em;
+  --wooj-type-mono-family: 'ABC Diatype Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --wooj-type-mono-size: 13px;
+  --wooj-type-mono-line: 18px;
+  --wooj-type-mono-weight: 400;
+  --wooj-type-mono-tracking: 0em;
+  /* layout */
+  --wooj-measure-reading: 65ch;
+  /* motion (springs have no native CSS equivalent — raw params exposed for a JS/bezier approximation) */
+  --wooj-motion-settle-response: 0.42s;
+  --wooj-motion-settle-damping: 0.72;
+  --wooj-motion-calm-duration: 450ms;
+  --wooj-motion-calm-ease: ease-in-out;
+}
