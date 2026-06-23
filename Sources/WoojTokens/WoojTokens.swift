@@ -96,14 +96,14 @@ public struct WoojTextStyle {
 }
 
 public enum WoojType {
-    public static let display = WoojTextStyle(family: "Fraunces", size: 40, lineHeight: 44, weight: .medium, tracking: -0.5)
-    public static let title = WoojTextStyle(family: "Fraunces", size: 28, lineHeight: 34, weight: .medium, tracking: -0.25)
-    public static let heading = WoojTextStyle(family: "Apercu", size: 20, lineHeight: 26, weight: .semibold, tracking: 0)
+    public static let display = WoojTextStyle(family: "Geist", size: 40, lineHeight: 44, weight: .medium, tracking: -0.5)
+    public static let title = WoojTextStyle(family: "Geist", size: 28, lineHeight: 34, weight: .medium, tracking: -0.25)
+    public static let heading = WoojTextStyle(family: "Geist", size: 20, lineHeight: 26, weight: .semibold, tracking: 0)
     public static let reading = WoojTextStyle(family: "Charter", size: 21, lineHeight: 34, weight: .regular, tracking: 0)
-    public static let body = WoojTextStyle(family: "Apercu", size: 16, lineHeight: 22, weight: .regular, tracking: 0)
-    public static let label = WoojTextStyle(family: "Apercu", size: 13, lineHeight: 18, weight: .medium, tracking: 0.3)
-    public static let caption = WoojTextStyle(family: "Apercu", size: 11, lineHeight: 14, weight: .regular, tracking: 0.4)
-    public static let mono = WoojTextStyle(family: "ABCDiatypeMono", size: 13, lineHeight: 18, weight: .regular, tracking: 0)
+    public static let body = WoojTextStyle(family: "Geist", size: 16, lineHeight: 22, weight: .regular, tracking: 0)
+    public static let label = WoojTextStyle(family: "Geist", size: 13, lineHeight: 18, weight: .medium, tracking: 0.3)
+    public static let caption = WoojTextStyle(family: "Geist", size: 11, lineHeight: 14, weight: .regular, tracking: 0.4)
+    public static let mono = WoojTextStyle(family: "Geist Mono", size: 13, lineHeight: 18, weight: .regular, tracking: 0)
 }
 
 public extension Text {

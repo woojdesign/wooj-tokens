@@ -1,6 +1,6 @@
 {
   "name": "@wooj/tokens",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Wooj design tokens — single source of truth, generated to Swift + CSS.",
   "type": "module",
   "scripts": {

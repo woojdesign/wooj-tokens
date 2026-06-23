@@ -32,10 +32,9 @@ const swiftWeight = (w) =>
   ({ 300: ".light", 400: ".regular", 500: ".medium", 600: ".semibold", 700: ".bold" }[w] ?? ".regular");
 const fontStack = (fam) =>
   ({
-    Fraunces: "'Fraunces', Georgia, 'Times New Roman', serif",
-    Charter: "'Charter', Georgia, serif",
-    Apercu: "'Apercu', -apple-system, system-ui, sans-serif",
-    ABCDiatypeMono: "'ABC Diatype Mono', ui-monospace, 'SF Mono', Menlo, monospace",
+    Geist: "'Geist', -apple-system, system-ui, sans-serif",
+    "Geist Mono": "'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace",
+    Charter: "'Charter', Georgia, 'Times New Roman', serif",
   }[fam] ?? `'${fam}', sans-serif`);
 
 // ---- Swift ----

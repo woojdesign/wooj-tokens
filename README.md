@@ -78,7 +78,7 @@ body  { background: var(--wooj-ground); color: var(--wooj-ink); }
 ## Notes
 
 - Colors are emitted as SwiftUI `Color` (works on iOS + macOS). Fonts use
-  `Font.custom` with system fallback, so `reading` (Charter) renders immediately;
-  Fraunces / Apercu / Diatype fall back until bundled into the app.
+  `Font.custom` with system fallback. Charter (`reading`) is a macOS system font;
+  Geist / Geist Mono (and Charter on iOS) fall back to system until bundled.
 - Dynamic Type, materials, and motion live in the **WoojUI** component layer that
   will sit on top of these tokens — not here. Tokens are values only.
